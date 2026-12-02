@@ -69,4 +69,4 @@
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/tajrin-0507.github.io">tajrin-0507</a></i></p>
+<p align="center"><i>⭐️ From <a href="https://github.com/tajrin-0507.github.io">tajrin-0507.github.io</a></i></p>
